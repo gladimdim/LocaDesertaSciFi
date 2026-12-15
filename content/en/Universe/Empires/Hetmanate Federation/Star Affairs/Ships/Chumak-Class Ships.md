@@ -9,7 +9,7 @@ translations:
 
 **Chumak** — a small transport ship with a [[../../../../Technologies/Warp/Warp|Warp]] drive, the most numerous type of interstellar vessel across all empires. Unlike the giant DARYAs, which number only in the hundreds, the Hetmanate fields **thousands** of Chumaks.
 
-![[../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_1.png]]
+![Chumak freighter and a small tug above a planet](../../../../../../Images/Universe/Generated/chumak-in-flight.png)
 
 The ship earned its name from the *chumaks* — historical Cossack traders and carters who, for centuries, hauled salt, fish, grain, and goods across the entire steppe from the Dnipro to Crimea and the Don on [[../../../../History/Old Earth|Old Earth]]. Likewise, the space Chumak is the workhorse of interstellar trade and logistics.
 
@@ -30,7 +30,7 @@ The ship earned its name from the *chumaks* — historical Cossack traders and c
 
 ## Construction
 
-![[../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_2.png]]
+![[../../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_2.png]]
 
 Externally, the Chumak resembles a simplified, miniature version of the DARYA — the same central trunk with "bone"-rails, but significantly shorter (2–5 km long) and with fewer arches. Instead of dozens of Warp shields, the Chumak carries only 2–4 shields, sufficient to create a Warp corridor around its compact hull.
 
@@ -38,7 +38,7 @@ The Warp system operates on the same principle as the DARYA: the Warp shields ac
 
 ## Power System
 
-![[../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_3.png]]
+![[../../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_3.png]]
 
 Instead of six Horizon-M reactors, the Chumak carries a single **Horizon-S** ("Simplified") reactor — a lightweight version of the large reactor, optimized for civilian and auxiliary vessels. Output: approximately 0.3 exajoules per day. This is sufficient to power the Warp shields, life support, hangar equipment, and basic protective fields, but insufficient to power any serious weaponry. Most Chumaks carry no weapons at all, relying on the speed of loading-spinup-jump or on escort ships traveling alongside.
 
@@ -58,7 +58,7 @@ Chumaks are the circulatory system of the interstellar economy. They handle task
 
 ## Escort
 
-![[../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_4.png]]
+![[../../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_4.png]]
 
 Unlike the DARYA, the Chumak has no permanent escort squadron. In wartime, Chumaks typically travel in **caravans** — groups of 5–15 ships escorted by 2–4 [[Tavr-Class Ships|Tavrs]] or hired escort vessels. In peacetime, most Chumaks fly alone — the risk of [[../../Military Affairs/Khartsyz|Khartsyz]] attack is considered acceptable compared to the cost of permanent escort for every run.
 
@@ -66,7 +66,7 @@ Some trading guilds install 2–4 [[Ship Weapons/Shilo-M Laser Mount|Shilo-M]] l
 
 ## Production
 
-![[../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_5.png]]
+![Chumak transports at an orbital shipyard](../../../../../../Images/Universe/Hetmanate-Federation/Ships/Ship_Chumak_1.png)
 
 The simplicity of the design allows Chumaks to be built not only at major orbital shipyards but also at regional berths in dozens of systems. Thanks to component standardization (a significant share of parts are unified with the DARYA, simplifying spare-parts logistics), production of a single ship takes 18–30 months. It is precisely this speed and low cost that made the Chumak the most numerous Warp-capable ship of humanity.
 

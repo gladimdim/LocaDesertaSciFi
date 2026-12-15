@@ -12,3 +12,5 @@ The warp engine was invented jointly on Jupiter's moon Europa. [[../../Jovian Eu
 A jump requires a massive body with gravity, such as Jupiter, that can accelerate a reactor using lawrencium or nobelium and fold space into a corridor leading to another point in space.
 
 Warp engines are installed only on the largest class of starships.
+
+![The first interstellar ship above Europa near Jupiter](../../../../Images/Universe/Generated/first-warp-jump.png)

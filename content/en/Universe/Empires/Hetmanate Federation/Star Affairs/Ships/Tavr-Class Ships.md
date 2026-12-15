@@ -8,7 +8,7 @@ translations:
 
 # Tavr-Class Combat Ship
 
-![A single Tavr above Earth, viewed from the front quarter](../../../../../../Images/Universe/Hetmanate-Federation/Ships/Tavr_Solar_Solo_Game.png)
+![A Tavr banks above a swirling storm on Earth](../../../../../../Images/Universe/Generated/tavr-earth-orbit.png)
 
 *A lone Tavr showing its horned silhouette, armored hull, and heavy gun mounts.*
 
@@ -18,7 +18,7 @@ Unlike light interceptors, which rely on speed, the "Tavr" is built for waging p
 
 The primary tactic of the "Tavr" is long-range combat. Thanks to powerful sensor suites, it is capable of detecting an enemy at hundreds of thousands of kilometers, opening fire long before entering close range. Within a squadron, Tavr-class ships form the main line of the fleet, gradually destroying enemy ships with concentrated fire.
 
-![A Tavr-class ship in deep space](../../../../../../Images/Universe/Hetmanate-Federation/Ships/Tavr_Deep_Space_Game.png)
+![Twin engines glow blue at the stern of a Tavr against the Milky Way](../../../../../../Images/Universe/Generated/tavr-deep-patrol.png)
 
 *A Tavr in deep space: high endurance and powerful sensor arrays allow for prolonged combat patrols far beyond friendly bases.*
 
@@ -58,7 +58,7 @@ During an offensive, "Tavrs" are covered by squadrons of [[Sokil|"Sokil"]] inter
 
 It is the Tavr-class ships that have become the symbol of the military might of the [[../../Hetmanate Federation|Hetmanate]]. Their appearance in a planet's orbit usually means that diplomacy has ended and war is beginning.
 
-![A Tavr enduring enemy laser fire](../../../../../../Images/Universe/Hetmanate-Federation/Ships/Tavr_Laser_Impact_Game.png)
+![Three Tavrs hold formation above a moon as a laser strikes the nearest ship](../../../../../../Images/Universe/Generated/tavr-holding-the-line.png)
 
 *A Tavr taking heavy laser damage during a protracted engagement while holding the line.*
 

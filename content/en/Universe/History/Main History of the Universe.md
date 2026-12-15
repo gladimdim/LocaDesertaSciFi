@@ -17,9 +17,9 @@ The first three interstellar guests were the heads of the warp-engine developmen
 
 The launch was broadcast to all four inhabited bodies of the Solar System: Earth, Mars, Europa, and Earth's first artificial satellite. About twenty billion people from all empires watched the ship depart Europa and head toward the Wastes of Jupiter for the warp jump. In the Wastes themselves, the cosmonauts sent their final signal, "Hayda," and vanished from Solar System radar. The gravitational wave of the transition shook the planets, though only instruments registered it.
 
-Two Earth days later, another gravitational wave struck the sensors placed around the Wastes. A few hours after that, Europa received a video signal from the cosmonauts. The astronomical time of their return from warp became the beginning of the new Stellar Era, or SE. Humanity gained access to any star.
+![Travelers at a Martian station watch the first warp jump broadcast](../../../Images/Universe/Generated/first-jump-broadcast.png)
 
-![[../../../Images/Universe/Generated/first-warp-jump.png]]
+Two Earth days later, another gravitational wave struck the sensors placed around the Wastes. A few hours after that, Europa received a video signal from the cosmonauts. The astronomical time of their return from warp became the beginning of the new Stellar Era, or SE. Humanity gained access to any star.
 
 ## The Martian Division of the Universe and the Teegarden Incident
 
@@ -56,6 +56,8 @@ Dan Rios, emperor of the Corporate Republic, was the first to draw three tickets
 - Jovian Europa was forbidden to favor any empire.
 
 A 200-year period of continuous expansion of warp stations and space settlement by the three empires began. Humanity conquered the Universe. The resettlement of the empires became known as the [[Great Departure|Great Departure]].
+
+![Colony ships leave Earth orbit during the Great Departure](../../../Images/Universe/Generated/great-departure.png)
 
 The Hetmanate finally departed in year 91 SE. Zoryana Sich, or Star Sich, was founded in the Virgo Supercluster.
 

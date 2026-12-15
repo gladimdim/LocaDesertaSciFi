@@ -27,6 +27,8 @@ The name comes from the mythical warriors of the pre-Cossack age on [[../../../H
 
 Analogues elsewhere: [[../../Empire of the Sun/Military Affairs/Samanaki|Samanaki]] in the [[../../Empire of the Sun/Empire of the Sun|Empire of the Sun]].
 
+![Armored Terminators boarding a spacecraft](../../../../../Images/Universe/Generated/terminators-orbital-boarding.png)
+
 ### Riflemen
 
 The most common type of Terminator. They mainly use long-range personal laser firearms. Their only cold weapon is a power or plasma saber. They fight by covering the furious charges of the Bohatyrs. Such Terminator detachments can also operate heavy infantry systems such as machine guns, mortars, and plasma cannons.
